@@ -161,4 +161,5 @@ class GraphModulePrinter:
             headers.append("eps_in")
             headers.append("eps_out")
 
-        print(tabulate(nodeSpecs, headers=headers, tablefmt="mixed_grid"))
+        # print(tabulate(nodeSpecs, headers=headers, tablefmt="mixed_grid"))
+        print(tabulate(nodeSpecs, headers=headers, tablefmt="github"))

@@ -47,7 +47,8 @@ class Quant(nn.Module):
 
         xScaled = x / self.scale
         xShifted = xScaled + self.zeroPoint
-        xRounded = torch.floor(xShifted + 0.5)
+        # xRounded = torch.floor(xShifted + 0.5)
+        xRounded = torch.round(xShifted)
 
         if self.bitWidth is not None:
             xRounded = torch.clamp(xRounded, self.minVal, self.maxVal)
